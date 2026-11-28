@@ -1,0 +1,10 @@
+{
+  "name": "Form Calculator",
+  "short_name": "Calculator",
+  "description": "A modern calculator",
+  "start_url": "/My-calculator/",
+  "scope": "/My-calculator/",
+  "display": "standalone",
+  "background_color": "#ece9e4",
+  "theme_color": "#ece9e4"
+}
